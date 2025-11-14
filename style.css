@@ -1,0 +1,25 @@
+body,
+html {
+  margin: 0px;
+  overflow: hidden;
+}
+
+.game {
+  text-decoration: unset;
+  color: white;
+  border: 2.5px solid black;
+  border-radius: 10px;
+  padding: 7px;
+  width: fit-content;
+  background-color: #0e0d0d;
+}
+
+body {
+  background-color: #131111;
+  width: 100vw;
+  height: 100vh;
+}
+
+a {
+  text-decoration: unset;
+}
